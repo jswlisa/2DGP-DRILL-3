@@ -40,7 +40,7 @@ def move_rectangle():
     move_right()
     move_bottom()
     move_left()
-    
+
     pass
 
 
@@ -54,6 +54,26 @@ def move_circle():
     pass
 
 
+def move_triangle_left():
+    pass
+
+
+def move_triangle_bottom():
+    pass
+
+
+def move_triangle_right():
+    pass
+
+
+def move_triangle():
+    print("Moving triangle")
+    move_triangle_left()
+    move_triangle_bottom()
+    move_triangle_right()
+    pass
+
+
 def draw_boy(x: float, y: float):
     clear_canvas_now()
     boy.draw_now(x, y)
@@ -61,8 +81,9 @@ def draw_boy(x: float, y: float):
 
 
 while True:
-    # move_circle()
+    move_circle()
     move_rectangle()
+    move_triangle()
     break
     pass
 
