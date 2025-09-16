@@ -55,6 +55,10 @@ def move_circle():
 
 
 def move_triangle_left():
+    x = 400
+    for y in range(550, 100, -5):
+        draw_boy(x, y)
+        x = x - 3
     pass
 
 
@@ -81,8 +85,8 @@ def draw_boy(x: float, y: float):
 
 
 while True:
-    move_circle()
-    move_rectangle()
+    # move_circle()
+    # move_rectangle()
     move_triangle()
     break
     pass
