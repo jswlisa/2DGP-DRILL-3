@@ -91,9 +91,9 @@ def draw_boy(x: float, y: float):
 
 
 while True:
-    move_circle()
     move_rectangle()
     move_triangle()
+    move_circle()
     pass
 
 close_canvas()
