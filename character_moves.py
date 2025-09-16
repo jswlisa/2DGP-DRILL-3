@@ -69,6 +69,10 @@ def move_triangle_bottom():
 
 
 def move_triangle_right():
+    x = 670
+    for y in range(100, 550, 5):
+        draw_boy(x, y)
+        x = x - 3
     pass
 
 
